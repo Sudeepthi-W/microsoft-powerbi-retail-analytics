@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <rect width="1200" height="720" fill="#F8FAFC"/>
+  <text x="48" y="58" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#111827">Contoso Retail Sales Analytics</text>
+  <text x="48" y="86" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#4B5563">Power BI executive overview mockup generated from the synthetic dataset</text>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="48" y="116" width="250" height="104" rx="8" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="68" y="148" font-size="13" fill="#6B7280">Total Sales</text>
+    <text x="68" y="188" font-size="30" font-weight="700" fill="#111827">$14.77M</text>
+
+    <rect x="318" y="116" width="250" height="104" rx="8" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="338" y="148" font-size="13" fill="#6B7280">Total Profit</text>
+    <text x="338" y="188" font-size="30" font-weight="700" fill="#111827">$7.55M</text>
+
+    <rect x="588" y="116" width="250" height="104" rx="8" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="608" y="148" font-size="13" fill="#6B7280">Profit Margin</text>
+    <text x="608" y="188" font-size="30" font-weight="700" fill="#111827">51.1%</text>
+
+    <rect x="858" y="116" width="250" height="104" rx="8" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="878" y="148" font-size="13" fill="#6B7280">Orders</text>
+    <text x="878" y="188" font-size="30" font-weight="700" fill="#111827">5,305</text>
+
+    <rect x="48" y="254" width="690" height="258" rx="8" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="70" y="290" font-size="16" font-weight="700" fill="#111827">Monthly Sales Trend</text>
+    <line x1="70" y1="365" x2="720" y2="365" stroke="#E5E7EB"/>
+    <line x1="70" y1="300" x2="70" y2="365" stroke="#E5E7EB"/>
+    <polyline points="70.0,236.8 98.3,259.7 126.5,233.1 154.8,244.6 183.0,244.1 211.3,221.9 239.6,248.8 267.8,259.9 296.1,222.3 324.3,203.7 352.6,203.5 380.9,204.4 409.1,233.8 437.4,249.3 465.7,204.4 493.9,219.4 522.2,197.1 550.4,203.2 578.7,214.5 607.0,198.4 635.2,210.4 663.5,191.1 691.7,170.0 720.0,223.3" fill="none" stroke="#2563EB" stroke-width="4"/>
+    <circle cx="720.0" cy="223.3" r="6" fill="#059669"/>
+    <text x="70" y="476" font-size="12" fill="#6B7280">2024-2025 monthly revenue with seasonal peaks in Q4</text>
+
+    <rect x="48" y="536" width="650" height="122" rx="8" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="70" y="572" font-size="16" font-weight="700" fill="#111827">Recommended Slicers</text>
+    <text x="70" y="610" font-size="13" fill="#374151">Year</text>
+    <text x="180" y="610" font-size="13" fill="#374151">Region</text>
+    <text x="310" y="610" font-size="13" fill="#374151">Category</text>
+    <text x="460" y="610" font-size="13" fill="#374151">Customer Segment</text>
+
+    <rect x="718" y="254" width="430" height="404" rx="8" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="740" y="290" font-size="16" font-weight="700" fill="#111827">Sales by Category</text>
+    <text x="740" y="524" font-size="12" fill="#374151">Cloud Services</text><rect x="870" y="510" width="260.0" height="18" rx="3" fill="#2563EB"/><text x="1140.0" y="524" font-size="12" fill="#111827">$3.97M</text><text x="740" y="556" font-size="12" fill="#374151">Software</text><rect x="870" y="542" width="256.5" height="18" rx="3" fill="#2563EB"/><text x="1136.5" y="556" font-size="12" fill="#111827">$3.92M</text><text x="740" y="588" font-size="12" fill="#374151">Hardware</text><rect x="870" y="574" width="252.2" height="18" rx="3" fill="#2563EB"/><text x="1132.2" y="588" font-size="12" fill="#111827">$3.85M</text><text x="740" y="620" font-size="12" fill="#374151">Services</text><rect x="870" y="606" width="107.0" height="18" rx="3" fill="#2563EB"/><text x="987.0" y="620" font-size="12" fill="#111827">$1.64M</text><text x="740" y="652" font-size="12" fill="#374151">Accessories</text><rect x="870" y="638" width="90.9" height="18" rx="3" fill="#2563EB"/><text x="970.9" y="652" font-size="12" fill="#111827">$1.39M</text>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+{
+  "seed": 20260612,
+  "date_range": "2024-01-01 to 2025-12-31",
+  "sales_rows": 7842,
+  "total_orders": 5305,
+  "products": 30,
+  "customers": 250,
+  "stores": 12,
+  "target_rows": 479,
+  "total_sales": 14773022.29,
+  "total_profit": 7547309.29,
+  "profit_margin": 0.5109,
+  "units_sold": 92417,
+  "average_order_value": 2784.74
+}

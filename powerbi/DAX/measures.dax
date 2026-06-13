@@ -1,0 +1,121 @@
+-- Core sales measures
+Total Sales =
+SUM ( 'Fact Sales'[net_sales] )
+
+Gross Sales =
+SUM ( 'Fact Sales'[gross_sales] )
+
+Total Profit =
+SUM ( 'Fact Sales'[profit] )
+
+COGS =
+SUM ( 'Fact Sales'[cogs] )
+
+Units Sold =
+SUM ( 'Fact Sales'[quantity] )
+
+Total Orders =
+DISTINCTCOUNT ( 'Fact Sales'[order_id] )
+
+Average Order Value =
+DIVIDE ( [Total Sales], [Total Orders] )
+
+Profit Margin % =
+DIVIDE ( [Total Profit], [Total Sales] )
+
+Discount Amount =
+SUM ( 'Fact Sales'[discount_amount] )
+
+Discount % =
+DIVIDE ( [Discount Amount], [Gross Sales] )
+
+-- Time intelligence
+Sales LY =
+CALCULATE (
+    [Total Sales],
+    SAMEPERIODLASTYEAR ( 'Dim Calendar'[date] )
+)
+
+Sales YoY =
+[Total Sales] - [Sales LY]
+
+Sales YoY % =
+DIVIDE ( [Sales YoY], [Sales LY] )
+
+Profit LY =
+CALCULATE (
+    [Total Profit],
+    SAMEPERIODLASTYEAR ( 'Dim Calendar'[date] )
+)
+
+Profit YoY % =
+DIVIDE ( [Total Profit] - [Profit LY], [Profit LY] )
+
+-- Target tracking
+Monthly Sales Target =
+CALCULATE (
+    SUM ( 'Fact Targets'[sales_target] ),
+    TREATAS ( VALUES ( 'Dim Calendar'[year_month] ), 'Fact Targets'[year_month] ),
+    TREATAS ( VALUES ( 'Dim Product'[category] ), 'Fact Targets'[category] ),
+    TREATAS ( VALUES ( 'Dim Store'[region] ), 'Fact Targets'[region] )
+)
+
+Monthly Profit Target =
+CALCULATE (
+    SUM ( 'Fact Targets'[profit_target] ),
+    TREATAS ( VALUES ( 'Dim Calendar'[year_month] ), 'Fact Targets'[year_month] ),
+    TREATAS ( VALUES ( 'Dim Product'[category] ), 'Fact Targets'[category] ),
+    TREATAS ( VALUES ( 'Dim Store'[region] ), 'Fact Targets'[region] )
+)
+
+Sales Target Variance =
+[Total Sales] - [Monthly Sales Target]
+
+Sales Target Attainment % =
+DIVIDE ( [Total Sales], [Monthly Sales Target] )
+
+Profit Target Variance =
+[Total Profit] - [Monthly Profit Target]
+
+Profit Target Attainment % =
+DIVIDE ( [Total Profit], [Monthly Profit Target] )
+
+-- Customer measures
+Active Customers =
+DISTINCTCOUNT ( 'Fact Sales'[customer_id] )
+
+Customer Count =
+DISTINCTCOUNT ( 'Dim Customer'[customer_id] )
+
+Repeat Customer Rate =
+VAR CustomerOrders =
+    ADDCOLUMNS (
+        VALUES ( 'Fact Sales'[customer_id] ),
+        "@Orders", CALCULATE ( DISTINCTCOUNT ( 'Fact Sales'[order_id] ) )
+    )
+VAR RepeatCustomers =
+    COUNTROWS ( FILTER ( CustomerOrders, [@Orders] > 1 ) )
+RETURN
+    DIVIDE ( RepeatCustomers, COUNTROWS ( CustomerOrders ) )
+
+Sales Per Active Customer =
+DIVIDE ( [Total Sales], [Active Customers] )
+
+-- Ranking helpers
+Product Sales Rank =
+RANKX (
+    ALLSELECTED ( 'Dim Product'[product_name] ),
+    [Total Sales],
+    ,
+    DESC,
+    DENSE
+)
+
+Store Sales Rank =
+RANKX (
+    ALLSELECTED ( 'Dim Store'[store_name] ),
+    [Total Sales],
+    ,
+    DESC,
+    DENSE
+)

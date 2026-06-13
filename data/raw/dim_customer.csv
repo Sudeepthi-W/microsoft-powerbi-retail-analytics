@@ -1,0 +1,251 @@
+customer_id,customer_name,segment,industry,region,signup_date
+C001,Amelia Rao,Consumer,Healthcare,North America,2024-04-17
+C002,Victor Garcia,Consumer,Technology,LATAM,2023-05-15
+C003,Victor Rao,Enterprise,Manufacturing,North America,2024-02-08
+C004,Fatima Verma,Enterprise,Education,North America,2023-10-18
+C005,Aarav Patel,Small Business,Technology,North America,2022-04-16
+C006,Nora Iyer,Consumer,Education,APAC,2024-01-31
+C007,Nora Das,Small Business,Retail,APAC,2023-09-30
+C008,Ethan Patel,Public Sector,Retail,North America,2023-12-12
+C009,Deepa Olsen,Small Business,Government,North America,2023-08-10
+C010,Kai Jones,Public Sector,Healthcare,North America,2023-09-17
+C011,Aarav Adams,Consumer,Healthcare,North America,2023-04-20
+C012,Camila Adams,Small Business,Retail,Europe,2024-06-04
+C013,Victor Quinn,Public Sector,Government,North America,2022-07-11
+C014,Nora Nair,Consumer,Education,North America,2022-07-27
+C015,Sofia White,Consumer,Healthcare,North America,2022-02-24
+C016,Camila Iyer,Public Sector,Education,APAC,2023-07-20
+C017,Amelia Jones,Consumer,Healthcare,North America,2022-08-07
+C018,Yara Jones,Consumer,Finance,APAC,2022-03-19
+C019,Ethan Rao,Consumer,Finance,North America,2022-01-29
+C020,Zane Turner,Enterprise,Healthcare,APAC,2022-04-25
+C021,Kai Turner,Small Business,Healthcare,North America,2022-01-06
+C022,Mateo Miller,Enterprise,Education,North America,2022-12-04
+C023,Victor Quinn,Small Business,Retail,Europe,2023-09-28
+C024,Victor Hughes,Consumer,Healthcare,North America,2022-04-08
+C025,Deepa Adams,Enterprise,Finance,Europe,2022-08-15
+C026,Victor Garcia,Small Business,Healthcare,Europe,2023-12-22
+C027,Sofia Evans,Consumer,Technology,APAC,2022-01-12
+C028,Theo Garcia,Consumer,Finance,North America,2024-01-28
+C029,Ethan Baker,Small Business,Healthcare,Europe,2023-03-22
+C030,Yara Iyer,Public Sector,Finance,North America,2022-05-12
+C031,Priya Verma,Consumer,Manufacturing,APAC,2023-08-10
+C032,Amelia Garcia,Consumer,Government,North America,2023-03-27
+C033,Olivia Hughes,Enterprise,Technology,North America,2023-12-16
+C034,Camila Olsen,Consumer,Finance,Europe,2022-10-22
+C035,Leah Zhang,Consumer,Manufacturing,APAC,2023-09-22
+C036,Kai Khan,Consumer,Retail,Europe,2024-04-19
+C037,Victor Garcia,Enterprise,Technology,North America,2022-10-06
+C038,Kai Lopez,Small Business,Education,APAC,2023-01-14
+C039,Amelia Adams,Enterprise,Manufacturing,Europe,2022-12-16
+C040,Ravi Young,Consumer,Healthcare,North America,2022-11-07
+C041,Ishaan Verma,Small Business,Government,APAC,2024-04-08
+C042,Ishaan Quinn,Consumer,Technology,Europe,2024-02-22
+C043,Amelia Lopez,Small Business,Finance,Europe,2024-06-16
+C044,Julia White,Small Business,Government,North America,2023-03-15
+C045,Victor Khan,Small Business,Finance,Europe,2022-07-10
+C046,Kai Turner,Small Business,Education,Europe,2022-07-27
+C047,Ravi Khan,Consumer,Technology,APAC,2023-07-16
+C048,Camila Chen,Small Business,Healthcare,Europe,2023-10-10
+C049,Zane Khan,Small Business,Retail,North America,2022-12-01
+C050,Camila Iyer,Consumer,Education,North America,2024-01-10
+C051,Nora Khan,Enterprise,Government,North America,2023-07-17
+C052,Julia Usman,Small Business,Retail,Europe,2023-09-14
+C053,Priya Zhang,Small Business,Education,North America,2023-08-18
+C054,Sofia Patel,Enterprise,Healthcare,North America,2022-01-16
+C055,Nora Iyer,Small Business,Manufacturing,APAC,2022-07-11
+C056,Fatima Hughes,Enterprise,Education,North America,2023-06-18
+C057,Hiro Quinn,Small Business,Retail,North America,2023-04-28
+C058,Priya Iyer,Enterprise,Manufacturing,Europe,2023-03-15
+C059,Kai Das,Consumer,Manufacturing,North America,2024-04-12
+C060,Priya Quinn,Public Sector,Finance,APAC,2023-09-27
+C061,Sofia Garcia,Small Business,Retail,North America,2022-04-02
+C062,Grace Hughes,Consumer,Education,North America,2023-05-27
+C063,Zane Lopez,Enterprise,Government,North America,2022-11-10
+C064,Leah Zhang,Small Business,Healthcare,North America,2023-11-24
+C065,Leah Zhang,Consumer,Healthcare,APAC,2023-01-14
+C066,Amelia Das,Consumer,Finance,North America,2023-06-20
+C067,Ethan Adams,Small Business,Finance,North America,2022-05-19
+C068,Olivia Miller,Small Business,Finance,LATAM,2023-09-05
+C069,Yara Jones,Consumer,Finance,Europe,2024-02-20
+C070,Mateo Evans,Consumer,Education,North America,2023-02-02
+C071,Ethan Adams,Enterprise,Finance,Europe,2022-02-26
+C072,Ravi Young,Small Business,Government,Europe,2023-08-31
+C073,Nora White,Consumer,Finance,North America,2024-03-23
+C074,Victor Olsen,Consumer,Government,APAC,2022-12-06
+C075,Camila Usman,Small Business,Retail,North America,2024-02-11
+C076,Kai Iyer,Small Business,Finance,LATAM,2023-10-01
+C077,Theo Turner,Enterprise,Manufacturing,North America,2023-07-24
+C078,Priya White,Small Business,Education,APAC,2022-04-13
+C079,Hiro Olsen,Consumer,Technology,North America,2023-01-09
+C080,Benjamin Rao,Small Business,Finance,APAC,2023-08-12
+C081,Zane Quinn,Small Business,Retail,North America,2024-02-12
+C082,Julia Patel,Public Sector,Manufacturing,Europe,2022-06-09
+C083,Leah Hughes,Public Sector,Education,APAC,2024-05-07
+C084,Victor Das,Consumer,Education,North America,2023-02-14
+C085,Ravi Olsen,Enterprise,Finance,North America,2024-03-02
+C086,Sofia Iyer,Consumer,Finance,North America,2023-08-07
+C087,Ishaan Usman,Enterprise,Government,North America,2022-02-28
+C088,Amelia Jones,Small Business,Finance,North America,2023-03-05
+C089,Zane Garcia,Consumer,Finance,Europe,2022-07-23
+C090,Benjamin Hughes,Enterprise,Manufacturing,Europe,2022-03-14
+C091,Theo Nair,Small Business,Technology,North America,2022-11-24
+C092,Olivia Quinn,Consumer,Finance,North America,2022-09-02
+C093,Benjamin Patel,Consumer,Technology,LATAM,2022-03-06
+C094,Aarav Miller,Consumer,Education,North America,2022-11-22
+C095,Julia Young,Public Sector,Technology,North America,2022-12-17
+C096,Ethan Smith,Consumer,Retail,North America,2022-10-02
+C097,Fatima Baker,Consumer,Healthcare,North America,2023-03-01
+C098,Ethan Adams,Consumer,Technology,North America,2023-08-23
+C099,Nora Rao,Consumer,Manufacturing,APAC,2023-07-27
+C100,Julia Das,Enterprise,Manufacturing,Europe,2023-04-08
+C101,Camila Baker,Small Business,Finance,APAC,2024-01-16
+C102,Hiro Turner,Small Business,Education,North America,2022-03-08
+C103,Uma Hughes,Consumer,Government,APAC,2023-10-19
+C104,Fatima Das,Enterprise,Government,Europe,2023-06-10
+C105,Victor Lopez,Small Business,Finance,North America,2024-01-26
+C106,Nora Turner,Enterprise,Education,North America,2022-11-20
+C107,Benjamin Evans,Public Sector,Education,North America,2023-01-16
+C108,Ravi Evans,Consumer,Healthcare,LATAM,2022-10-22
+C109,Olivia Das,Enterprise,Education,Europe,2022-02-07
+C110,Kai Young,Small Business,Finance,North America,2023-05-16
+C111,Kai Smith,Enterprise,Manufacturing,APAC,2024-03-11
+C112,Ravi Turner,Consumer,Finance,North America,2022-05-20
+C113,Kai Nair,Small Business,Retail,Europe,2023-12-10
+C114,Ethan Khan,Consumer,Education,APAC,2023-11-02
+C115,Deepa Chen,Consumer,Government,North America,2022-06-01
+C116,Uma Das,Public Sector,Manufacturing,Europe,2022-10-26
+C117,Uma Verma,Enterprise,Retail,North America,2023-06-10
+C118,Yara Turner,Enterprise,Retail,APAC,2022-10-10
+C119,Priya Quinn,Consumer,Healthcare,Europe,2024-01-09
+C120,Theo Patel,Consumer,Finance,Europe,2022-06-16
+C121,Uma Olsen,Enterprise,Education,APAC,2024-04-21
+C122,Benjamin Smith,Public Sector,Retail,North America,2022-10-12
+C123,Ravi Usman,Small Business,Healthcare,APAC,2023-06-18
+C124,Fatima Miller,Enterprise,Education,Europe,2023-01-24
+C125,Hiro White,Consumer,Government,North America,2024-05-09
+C126,Leah Miller,Enterprise,Retail,LATAM,2022-01-16
+C127,Ethan Rao,Public Sector,Technology,North America,2024-04-05
+C128,Yara Das,Small Business,Manufacturing,North America,2024-06-02
+C129,Ishaan Olsen,Consumer,Healthcare,North America,2022-06-01
+C130,Ethan Lopez,Small Business,Education,APAC,2023-10-03
+C131,Aarav Garcia,Consumer,Healthcare,North America,2022-07-14
+C132,Sofia Khan,Consumer,Healthcare,North America,2023-06-28
+C133,Leah Zhang,Small Business,Education,LATAM,2022-09-16
+C134,Aarav Young,Enterprise,Education,North America,2022-01-06
+C135,Aarav Young,Small Business,Retail,North America,2022-02-09
+C136,Hiro Verma,Enterprise,Education,Europe,2023-12-12
+C137,Kai Evans,Consumer,Manufacturing,APAC,2024-03-31
+C138,Hiro Olsen,Enterprise,Education,North America,2022-11-18
+C139,Benjamin Hughes,Small Business,Retail,APAC,2022-09-08
+C140,Kai Chen,Small Business,Education,Europe,2022-04-04
+C141,Grace Baker,Public Sector,Finance,North America,2022-07-28
+C142,Priya Das,Public Sector,Manufacturing,North America,2024-05-22
+C143,Sofia Nair,Consumer,Finance,Europe,2023-10-18
+C144,Olivia Nair,Public Sector,Education,North America,2022-09-23
+C145,Leah Lopez,Consumer,Education,North America,2022-01-27
+C146,Nora White,Small Business,Technology,North America,2022-11-25
+C147,Ishaan Rao,Consumer,Education,North America,2022-05-01
+C148,Hiro Garcia,Small Business,Technology,APAC,2022-12-15
+C149,Ishaan Olsen,Enterprise,Healthcare,North America,2022-11-26
+C150,Uma Quinn,Consumer,Government,APAC,2023-06-14
+C151,Yara Smith,Small Business,Finance,North America,2022-11-25
+C152,Yara Young,Enterprise,Education,North America,2022-03-01
+C153,Grace Usman,Small Business,Education,Europe,2023-07-10
+C154,Hiro Khan,Consumer,Healthcare,APAC,2022-08-13
+C155,Sofia Usman,Enterprise,Government,LATAM,2023-11-18
+C156,Camila Das,Small Business,Government,APAC,2022-12-29
+C157,Ethan Das,Enterprise,Government,LATAM,2022-12-16
+C158,Fatima Verma,Enterprise,Government,North America,2022-09-13
+C159,Leah Miller,Enterprise,Retail,North America,2023-06-29
+C160,Leah Garcia,Consumer,Government,North America,2024-01-30
+C161,Sofia Hughes,Consumer,Government,North America,2023-06-04
+C162,Mateo Hughes,Small Business,Finance,APAC,2022-09-11
+C163,Priya Miller,Small Business,Healthcare,North America,2022-07-04
+C164,Priya Turner,Small Business,Finance,North America,2024-06-05
+C165,Ethan Rao,Consumer,Finance,North America,2024-02-03
+C166,Zane Smith,Small Business,Finance,North America,2023-10-02
+C167,Sofia Chen,Public Sector,Government,Europe,2023-05-15
+C168,Amelia White,Enterprise,Healthcare,Europe,2022-07-19
+C169,Zane Verma,Public Sector,Finance,APAC,2024-01-05
+C170,Camila Quinn,Public Sector,Government,Europe,2022-12-25
+C171,Amelia Zhang,Consumer,Government,Europe,2023-12-20
+C172,Julia Turner,Public Sector,Technology,North America,2022-10-12
+C173,Yara Verma,Consumer,Government,Europe,2022-07-01
+C174,Olivia Chen,Consumer,Education,North America,2022-08-31
+C175,Ravi Turner,Small Business,Manufacturing,Europe,2022-11-05
+C176,Priya Baker,Small Business,Technology,North America,2022-02-05
+C177,Nora Patel,Consumer,Technology,LATAM,2023-01-10
+C178,Julia Nair,Consumer,Finance,Europe,2023-07-02
+C179,Aarav Young,Small Business,Technology,Europe,2022-09-18
+C180,Victor Quinn,Consumer,Education,North America,2022-03-21
+C181,Grace Iyer,Small Business,Government,Europe,2022-03-15
+C182,Kai Turner,Enterprise,Technology,APAC,2022-04-15
+C183,Uma Chen,Consumer,Finance,LATAM,2022-07-20
+C184,Victor Baker,Small Business,Healthcare,North America,2022-12-19
+C185,Priya Quinn,Enterprise,Technology,Europe,2023-05-01
+C186,Kai Olsen,Consumer,Government,APAC,2022-07-25
+C187,Yara Smith,Enterprise,Finance,Europe,2022-11-01
+C188,Ravi Verma,Small Business,Government,APAC,2023-11-29
+C189,Benjamin Adams,Small Business,Technology,North America,2024-05-26
+C190,Priya Adams,Enterprise,Healthcare,North America,2022-11-03
+C191,Mateo Turner,Enterprise,Retail,APAC,2023-11-16
+C192,Priya Khan,Small Business,Government,APAC,2024-04-13
+C193,Mateo Adams,Small Business,Finance,APAC,2023-09-04
+C194,Theo Evans,Small Business,Technology,Europe,2023-05-18
+C195,Uma Hughes,Consumer,Manufacturing,APAC,2022-05-04
+C196,Sofia Rao,Consumer,Healthcare,North America,2022-03-28
+C197,Ethan Verma,Small Business,Technology,APAC,2022-06-21
+C198,Sofia Turner,Small Business,Technology,North America,2023-05-02
+C199,Priya White,Public Sector,Government,LATAM,2023-09-28
+C200,Ravi Nair,Enterprise,Retail,Europe,2023-05-24
+C201,Grace Patel,Small Business,Retail,North America,2024-05-12
+C202,Victor Das,Consumer,Retail,Europe,2024-01-10
+C203,Theo Khan,Enterprise,Retail,North America,2023-10-20
+C204,Victor Baker,Public Sector,Finance,Europe,2023-11-13
+C205,Amelia Baker,Small Business,Finance,LATAM,2022-05-21
+C206,Priya Chen,Consumer,Education,APAC,2023-10-03
+C207,Grace Patel,Consumer,Technology,APAC,2023-03-15
+C208,Ethan Chen,Small Business,Technology,LATAM,2022-03-20
+C209,Leah Patel,Enterprise,Government,North America,2022-02-26
+C210,Leah Verma,Consumer,Manufacturing,Europe,2024-06-06
+C211,Victor Das,Consumer,Manufacturing,Europe,2023-05-13
+C212,Benjamin Baker,Consumer,Technology,North America,2023-12-30
+C213,Ishaan Smith,Public Sector,Healthcare,APAC,2022-03-30
+C214,Julia Iyer,Enterprise,Technology,LATAM,2022-05-24
+C215,Deepa Usman,Small Business,Healthcare,North America,2022-09-18
+C216,Nora Iyer,Small Business,Retail,North America,2022-09-28
+C217,Mateo Evans,Enterprise,Education,Europe,2022-06-12
+C218,Olivia Zhang,Public Sector,Technology,APAC,2023-09-06
+C219,Sofia Turner,Small Business,Retail,LATAM,2023-01-14
+C220,Ravi Baker,Consumer,Finance,APAC,2024-03-28
+C221,Yara Verma,Consumer,Healthcare,North America,2022-09-02
+C222,Aarav Miller,Small Business,Retail,LATAM,2022-03-27
+C223,Yara Nair,Enterprise,Retail,North America,2023-04-29
+C224,Grace Jones,Consumer,Government,North America,2022-08-06
+C225,Mateo Turner,Small Business,Technology,APAC,2023-10-01
+C226,Aarav Das,Enterprise,Technology,LATAM,2023-04-26
+C227,Fatima Garcia,Small Business,Technology,North America,2023-05-26
+C228,Hiro Baker,Small Business,Healthcare,North America,2022-01-14
+C229,Leah Adams,Small Business,Government,APAC,2022-12-24
+C230,Mateo Nair,Consumer,Healthcare,Europe,2023-03-05
+C231,Grace Olsen,Consumer,Government,North America,2024-05-16
+C232,Mateo Young,Enterprise,Healthcare,North America,2022-07-07
+C233,Ishaan Zhang,Small Business,Retail,North America,2023-08-22
+C234,Mateo Smith,Enterprise,Education,North America,2022-07-21
+C235,Benjamin Lopez,Enterprise,Technology,North America,2024-03-13
+C236,Priya Hughes,Small Business,Education,APAC,2022-07-31
+C237,Olivia Khan,Small Business,Government,Europe,2023-06-13
+C238,Ravi Chen,Consumer,Technology,LATAM,2023-12-13
+C239,Ishaan Olsen,Small Business,Technology,North America,2023-06-27
+C240,Uma Garcia,Consumer,Education,North America,2023-02-16
+C241,Uma Usman,Enterprise,Education,APAC,2022-09-22
+C242,Aarav Turner,Small Business,Healthcare,North America,2023-11-23
+C243,Priya Quinn,Small Business,Technology,North America,2024-03-05
+C244,Amelia Garcia,Consumer,Education,APAC,2022-01-13
+C245,Kai Khan,Public Sector,Government,Europe,2022-11-17
+C246,Mateo Adams,Small Business,Manufacturing,North America,2022-12-21
+C247,Camila Patel,Small Business,Healthcare,North America,2023-11-21
+C248,Amelia Turner,Consumer,Finance,North America,2023-02-23
+C249,Olivia Hughes,Consumer,Education,North America,2023-11-10
+C250,Kai Rao,Consumer,Education,North America,2023-10-04

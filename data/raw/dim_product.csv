@@ -1,0 +1,31 @@
+product_id,product_name,category,subcategory,list_price,unit_cost
+P001,Contoso Laptop 13,Hardware,Laptops,1099.00,705.00
+P002,Contoso Laptop 15,Hardware,Laptops,1399.00,890.00
+P003,Contoso Workstation Pro,Hardware,Desktops,1899.00,1210.00
+P004,Contoso Mini Desktop,Hardware,Desktops,799.00,510.00
+P005,Contoso Tablet Air,Hardware,Tablets,649.00,392.00
+P006,Contoso Tablet Pro,Hardware,Tablets,929.00,585.00
+P007,Contoso Monitor 24,Accessories,Monitors,229.00,135.00
+P008,Contoso Monitor 32,Accessories,Monitors,459.00,285.00
+P009,Contoso Docking Station,Accessories,Docks,189.00,98.00
+P010,Contoso Keyboard Mouse Kit,Accessories,Input,79.00,32.00
+P011,Contoso Headset,Accessories,Audio,129.00,58.00
+P012,Contoso Webcam HD,Accessories,Video,99.00,47.00
+P013,Productivity Suite Basic,Software,Productivity,149.00,42.00
+P014,Productivity Suite Premium,Software,Productivity,249.00,70.00
+P015,Security Suite Standard,Software,Security,199.00,64.00
+P016,Security Suite Enterprise,Software,Security,399.00,128.00
+P017,Analytics Desktop License,Software,Analytics,299.00,88.00
+P018,Analytics Team License,Software,Analytics,699.00,210.00
+P019,Cloud Backup Seat,Cloud Services,Backup,16.00,5.00
+P020,Cloud Storage 1TB,Cloud Services,Storage,12.00,4.00
+P021,Cloud Compute Starter,Cloud Services,Compute,89.00,34.00
+P022,Cloud Compute Business,Cloud Services,Compute,249.00,94.00
+P023,Collaboration Seat,Cloud Services,Collaboration,18.00,6.00
+P024,Voice Meeting Add-on,Cloud Services,Collaboration,9.00,3.00
+P025,Extended Warranty 1 Year,Services,Warranty,89.00,24.00
+P026,Extended Warranty 3 Year,Services,Warranty,199.00,54.00
+P027,Deployment Support Basic,Services,Implementation,499.00,185.00
+P028,Deployment Support Premium,Services,Implementation,1299.00,495.00
+P029,Training Workshop,Services,Training,899.00,310.00
+P030,Data Migration Package,Services,Implementation,1599.00,610.00

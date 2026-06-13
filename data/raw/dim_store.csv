@@ -1,0 +1,13 @@
+store_id,store_name,channel,city,country,region
+S001,Contoso Online US,Online,Seattle,United States,North America
+S002,Contoso Online UK,Online,London,United Kingdom,Europe
+S003,Contoso Online India,Online,Bengaluru,India,APAC
+S004,Contoso Online Brazil,Online,Sao Paulo,Brazil,LATAM
+S005,Seattle Flagship,Retail,Seattle,United States,North America
+S006,New York Tech Center,Retail,New York,United States,North America
+S007,London Experience Store,Retail,London,United Kingdom,Europe
+S008,Berlin Retail Hub,Retail,Berlin,Germany,Europe
+S009,Bengaluru Retail Hub,Retail,Bengaluru,India,APAC
+S010,Singapore Partner Direct,Partner,Singapore,Singapore,APAC
+S011,Mexico City Partner,Partner,Mexico City,Mexico,LATAM
+S012,Toronto Partner Direct,Partner,Toronto,Canada,North America
